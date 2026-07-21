@@ -9,7 +9,7 @@ A passionate Web Developer focused on building clean, user-friendly websites and
 
 ---
 
-## 🧑‍💻 About Me
+## 👩‍💻 About Me
 
 <img align="right" src="https://media.giphy.com/media/qgQUGG4dbv5BLPP4PP/giphy.gif" width="300" alt="Coding GIF" />
 
