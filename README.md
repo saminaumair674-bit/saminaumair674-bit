@@ -1,6 +1,6 @@
 <!-- Banner Image -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6c5ce7&height=200&section=header&text=Hi%20👋,%20I'm%20Samina&fontSize=50&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%20👋,%20I'm%20Samina&fontSize=50&animation=fadeIn" width="100%" />
 </p>
 
 # 💻 Web Developer
