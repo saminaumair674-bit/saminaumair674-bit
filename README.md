@@ -27,8 +27,8 @@ A passionate Web Developer focused on building clean, user-friendly websites and
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages & Frameworks** | HTML5, CSS3, JavaScript, Bootstrap |
-| **Tools & Platforms** | Git, GitHub, LinkedIn, VS Code |
+| **Languages & Frameworks** | HTML5, CSS3, JavaScript, Bootstrap, python |
+| **Tools & Platforms** | Git, GitHub, LinkedIn, VS Code, Canva, figma|
 
 ---
 
