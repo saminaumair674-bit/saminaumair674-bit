@@ -34,10 +34,9 @@ A passionate Web Developer focused on building clean, user-friendly websites and
 
 ## 📬 Connect With Me
 
-* 💼 **LinkedIn:** [saminaumair](https://www.linkedin.com/in/samina-umair-392619413/)
-* 🐙 **GitHub:** [saminaumair674-bit](https://github.com/saminaumair674-bit)
-* ✉  **Gmail:** [saminaumair](madihaumair674@gmail.com)
-
+* 💼 **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/samina-umair-392619413/)
+* 🐙 **GitHub:** [GitHub Profile](https://github.com/saminaumair674-bit)
+* ✉️ **Gmail:** [Email Me](madihaumair674@gmail.com)
 ---
 
 <p align="center">
